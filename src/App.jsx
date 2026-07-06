@@ -180,6 +180,9 @@ function App() {
     return sortDirection === "asc" ? comparison : -comparison;
   });
 
+  // Helper function to introduction delays to test for loading states
+  const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
   useEffect(() => {
     const controller = new AbortController();
     const signal = controller.signal;
